@@ -1,0 +1,17 @@
+# RatClub
+
+Starter repository setup for:
+
+- Frontend: TypeScript
+- Backend: Node.js and Python
+
+## Quick start
+
+1. Add your frontend code under a directory such as `frontend/`.
+2. Add your backend services under directories such as `backend-node/` and `backend-python/`.
+3. Keep local environment variables in `.env` files (ignored by git).
+
+## Notes
+
+- This repository includes a `.gitignore` configured for TypeScript, Node.js, and Python development.
+- If you use monorepo tooling (e.g., Turborepo, Nx), extend `.gitignore` with tool-specific artifacts as needed.
